@@ -1,0 +1,32 @@
+# Unity-generated folders at each project root
+/Basic_Games/*/[Ll]ibrary/
+/Basic_Games/*/[Tt]emp/
+/Basic_Games/*/[Oo]bj/
+/Basic_Games/*/[Ll]ogs/
+/Basic_Games/*/[Uu]ser[Ss]ettings/
+/Basic_Games/*/[Bb]uild/
+/Basic_Games/*/[Bb]uilds/
+/Basic_Games/*/[Mm]emory[Cc]aptures/
+/Basic_Games/*/[Rr]ecordings/
+
+# Local editor configuration and generated IDE files
+/Basic_Games/*/.idea/
+/Basic_Games/*/.vs/
+/Basic_Games/*/.vscode/
+/Basic_Games/*/*.csproj
+/Basic_Games/*/*.sln
+/Basic_Games/*/*.slnx
+/Basic_Games/*/*.user
+/Basic_Games/*/*.suo
+/Basic_Games/*/*.userprefs
+
+# Build packages and Unity crash reports
+/Basic_Games/*/*.apk
+/Basic_Games/*/*.aab
+/Basic_Games/*/*.app/
+/Basic_Games/*/*.exe
+/Basic_Games/*/*_Data/
+/Basic_Games/*/*_BackUpThisFolder_ButDontShipItWithYourGame/
+/Basic_Games/*/*_BurstDebugInformation_DoNotShip/
+/Basic_Games/*/crashlytics-build.properties
+/Basic_Games/*/sysinfo.txt
