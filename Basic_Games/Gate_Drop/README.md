@@ -77,3 +77,5 @@ flowchart LR
 2. Open the project with Unity `6000.4.8f1` and let Unity import the assets and resolve its packages.
 3. In the Project window, open [SampleScene](Assets/Scenes/SampleScene.unity) under `Assets/Scenes`.
 4. Enter Play mode, focus the Game view, and left-click the red gates to release the ball.
+
+**Play Mode verification:** In Unity `6000.4.8f1`, one left-click removed each red gate. After both gates were removed, the ball rolled down the chute and reached the green platform.
