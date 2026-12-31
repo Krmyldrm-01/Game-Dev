@@ -8,6 +8,18 @@ A mobile-oriented Unity prototype for learning how joystick input, `CharacterCon
 
 Drag the on-screen joystick to move the character. Small inputs are filtered by a dead zone. Pushing beyond 80% of the joystick range switches from walking to running. Press **Jump** while grounded to jump. The Animator switches among idle, walking, running, and airborne states using the movement controller's boolean parameters.
 
+## Play Mode Screenshots
+
+![Landscape Device Simulator preview with the joystick on the left and the Jump button on the right](Screenshots/mobile-controls.png)
+
+**Mobile controls.** Unity's Device Simulator shows the landscape layout, with the movement joystick on the left and the **Jump** button on the right. This preview uses the local test scene's closer camera framing.
+
+![Unity Animator with IsJumping enabled and the airborne character visible in the Game view](Screenshots/jump-animator.png)
+
+**Jump and Animator state.** The Game view shows the character airborne after pressing **Jump**. The Animator shows `IsJumping` enabled and the transition into the Jump state.
+
+In Unity `6000.4.8f1` Play Mode, dragging the joystick moved the character, and pressing **Jump** triggered the airborne state.
+
 ## Script Architecture
 
 | Component | Responsibility |
